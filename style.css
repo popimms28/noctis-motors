@@ -1,0 +1,204 @@
+
+/* =========================
+   GENERAL STYLING
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #111111;
+    color: white;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+header {
+    padding: 30px;
+    text-align: center;
+    border-bottom: 1px solid #292929;
+}
+
+header h1 {
+    font-size: 24px;
+    font-weight: 400;
+    letter-spacing: 6px;
+}
+
+/* =========================
+   NAVIGATION
+========================= */
+
+nav {
+    text-align: center;
+    padding: 25px;
+    background-color: #151515;
+}
+
+nav a {
+    color: #aaaaaa;
+    text-decoration: none;
+    margin: 0 20px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: white;
+}
+
+/* =========================
+   MAIN SECTION
+========================= */
+
+main {
+    width: 100%;
+    margin: auto;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.button {
+    display: inline-block;
+    margin-top: 35px;
+    padding: 15px 35px;
+    border: 1px solid #777777;
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 2px;
+    transition: 0.3s;
+    border-radius: 50px;
+}
+
+.button:hover {
+    background-color: white;
+    color: black;
+}
+
+/* =========================
+   GENERAL SECTIONS
+========================= */
+
+section {
+    text-align: center;
+    padding: 80px 20px;
+    background-color: #151515;
+}
+
+section h2 {
+    font-size: 28px;
+    font-weight: 400;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+section p {
+    color: #888888;
+    font-size: 15px;
+    letter-spacing: 1px;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+#hero {
+    text-align: center;
+    min-height: 650px;
+    padding: 180px 20px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.35),
+                        rgba(0, 0, 0, 0.35)),
+        url("images/noctis-hero.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+#hero h2 {
+    font-size: 42px;
+    font-weight: 400;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+#hero p {
+    color: #dddddd;
+    font-size: 16px;
+    letter-spacing: 1px;
+}
+
+/* =========================
+   VEHICLES SECTION
+========================= */
+
+#vehicles {
+    text-align: center;
+    padding: 100px 20px;
+    background-color: #151515;
+}
+
+#vehicles h2 {
+    font-size: 28px;
+    font-weight: 400;
+    letter-spacing: 5px;
+    margin-bottom: 20px;
+}
+
+#vehicles p {
+    color: #888888;
+    font-size: 15px;
+    letter-spacing: 1px;
+}
+
+/* =========================
+   VEHICLE CARD
+========================= */
+
+.car-card {
+    max-width: 700px;
+    margin: 60px auto 0;
+    padding: 70px 30px;
+    border: 1px solid #292929;
+    background-color: #111111;
+}
+
+.car-card h3 {
+    font-size: 22px;
+    font-weight: 400;
+    letter-spacing: 4px;
+    margin-bottom: 15px;
+}
+
+.car-card p {
+    color: #888888;
+    margin-bottom: 20px;
+}
+
+/* =========================
+   DIVIDERS
+========================= */
+
+hr {
+    border: none;
+    height: 1px;
+    background-color: #292929;
+    margin: 0;
+}
